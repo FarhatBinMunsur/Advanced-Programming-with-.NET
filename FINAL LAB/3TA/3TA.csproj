@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>_3TA</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.15">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="3TA_App.BLL\3TA_App.BLL.csproj" />
+    <ProjectReference Include="3TA_App.DAL\3TA_App.DAL.csproj" />
+  </ItemGroup>
+
+	<ItemGroup>
+		<Compile Remove="3TA_App.BLL\**\*.cs" />
+		<Compile Remove="3TA_App.DAL\**\*.cs" />
+	</ItemGroup>
+
+</Project>

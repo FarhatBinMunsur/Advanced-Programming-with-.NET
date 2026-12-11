@@ -1,0 +1,408 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77935058-8989-3F1B-4E60-2C305A0FB0C5}|BloodBankBackend\\BloodBankBackend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankbackend\\controllers\\receivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77935058-8989-3F1B-4E60-2C305A0FB0C5}|BloodBankBackend\\BloodBankBackend.csproj|solutionrelative:bloodbankbackend\\controllers\\receivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\views\\receiver\\myrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\views\\receiver\\myrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\controllers\\receivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\controllers\\receivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\models\\readbloodrequestviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\models\\readbloodrequestviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\models\\createbloodrequestviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\models\\createbloodrequestviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77935058-8989-3F1B-4E60-2C305A0FB0C5}|BloodBankBackend\\BloodBankBackend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankbackend\\models\\dto\\readbloodrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77935058-8989-3F1B-4E60-2C305A0FB0C5}|BloodBankBackend\\BloodBankBackend.csproj|solutionrelative:bloodbankbackend\\models\\dto\\readbloodrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77935058-8989-3F1B-4E60-2C305A0FB0C5}|BloodBankBackend\\BloodBankBackend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankbackend\\models\\bloodrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77935058-8989-3F1B-4E60-2C305A0FB0C5}|BloodBankBackend\\BloodBankBackend.csproj|solutionrelative:bloodbankbackend\\models\\bloodrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77935058-8989-3F1B-4E60-2C305A0FB0C5}|BloodBankBackend\\BloodBankBackend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankbackend\\controllers\\bloodrequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77935058-8989-3F1B-4E60-2C305A0FB0C5}|BloodBankBackend\\BloodBankBackend.csproj|solutionrelative:bloodbankbackend\\controllers\\bloodrequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77935058-8989-3F1B-4E60-2C305A0FB0C5}|BloodBankBackend\\BloodBankBackend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankbackend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77935058-8989-3F1B-4E60-2C305A0FB0C5}|BloodBankBackend\\BloodBankBackend.csproj|solutionrelative:bloodbankbackend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\views\\receiver\\donordetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\views\\receiver\\donordetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77935058-8989-3F1B-4E60-2C305A0FB0C5}|BloodBankBackend\\BloodBankBackend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankbackend\\models\\dto\\createbloodrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77935058-8989-3F1B-4E60-2C305A0FB0C5}|BloodBankBackend\\BloodBankBackend.csproj|solutionrelative:bloodbankbackend\\models\\dto\\createbloodrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\controllers\\donorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\controllers\\donorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\views\\shared\\_receiversidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\views\\shared\\_receiversidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\views\\receiver\\finddonors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\views\\receiver\\finddonors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\models\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\models\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\views\\admin\\createadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\views\\admin\\createadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\views\\admin\\manageadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\views\\admin\\manageadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\bloodbankbackend\\bloodbankfrontend\\views\\receiver\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D57DB25A-526F-0F5D-AAB2-C7FDF603A91D}|BloodBankFrontend\\BloodBankFrontend.csproj|solutionrelative:bloodbankfrontend\\views\\receiver\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 475,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankBackend\\Models\\User.cs",
+              "RelativeDocumentMoniker": "BloodBankBackend\\Models\\User.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankBackend\\Models\\User.cs",
+              "RelativeToolTip": "BloodBankBackend\\Models\\User.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T16:19:46.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BloodRequestsController.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankBackend\\Controllers\\BloodRequestsController.cs",
+              "RelativeDocumentMoniker": "BloodBankBackend\\Controllers\\BloodRequestsController.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankBackend\\Controllers\\BloodRequestsController.cs",
+              "RelativeToolTip": "BloodBankBackend\\Controllers\\BloodRequestsController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwBUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T14:57:14.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BloodRequest.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankBackend\\Models\\BloodRequest.cs",
+              "RelativeDocumentMoniker": "BloodBankBackend\\Models\\BloodRequest.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankBackend\\Models\\BloodRequest.cs",
+              "RelativeToolTip": "BloodBankBackend\\Models\\BloodRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T14:24:45.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReceiverController.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankBackend\\Controllers\\ReceiverController.cs",
+              "RelativeDocumentMoniker": "BloodBankBackend\\Controllers\\ReceiverController.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankBackend\\Controllers\\ReceiverController.cs",
+              "RelativeToolTip": "BloodBankBackend\\Controllers\\ReceiverController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwEMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T14:10:34.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BloodBankFrontend\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwEsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T16:15:03.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Program.cs",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Program.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Program.cs",
+              "RelativeToolTip": "BloodBankFrontend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:55:03.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "BloodBankFrontend\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:16:19.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserViewModel.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Models\\UserViewModel.cs",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Models\\UserViewModel.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Models\\UserViewModel.cs",
+              "RelativeToolTip": "BloodBankFrontend\\Models\\UserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:52:47.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DashBoard.cshtml",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Receiver\\DashBoard.cshtml",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Views\\Receiver\\DashBoard.cshtml",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Receiver\\DashBoard.cshtml",
+              "RelativeToolTip": "BloodBankFrontend\\Views\\Receiver\\DashBoard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-27T13:49:43.328Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 565,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReadBloodRequestViewModel.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Models\\ReadBloodRequestViewModel.cs",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Models\\ReadBloodRequestViewModel.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Models\\ReadBloodRequestViewModel.cs",
+              "RelativeToolTip": "BloodBankFrontend\\Models\\ReadBloodRequestViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T15:56:07.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyRequests.cshtml",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Receiver\\MyRequests.cshtml",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Views\\Receiver\\MyRequests.cshtml",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Receiver\\MyRequests.cshtml",
+              "RelativeToolTip": "BloodBankFrontend\\Views\\Receiver\\MyRequests.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T15:12:40.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateBloodRequestDto.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankBackend\\Models\\Dto\\CreateBloodRequestDto.cs",
+              "RelativeDocumentMoniker": "BloodBankBackend\\Models\\Dto\\CreateBloodRequestDto.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankBackend\\Models\\Dto\\CreateBloodRequestDto.cs",
+              "RelativeToolTip": "BloodBankBackend\\Models\\Dto\\CreateBloodRequestDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowBQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T14:06:03.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReadBloodRequestDto.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankBackend\\Models\\Dto\\ReadBloodRequestDto.cs",
+              "RelativeDocumentMoniker": "BloodBankBackend\\Models\\Dto\\ReadBloodRequestDto.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankBackend\\Models\\Dto\\ReadBloodRequestDto.cs",
+              "RelativeToolTip": "BloodBankBackend\\Models\\Dto\\ReadBloodRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T14:06:54.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DonorDetails.cshtml",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Receiver\\DonorDetails.cshtml",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Views\\Receiver\\DonorDetails.cshtml",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Receiver\\DonorDetails.cshtml",
+              "RelativeToolTip": "BloodBankFrontend\\Views\\Receiver\\DonorDetails.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-27T15:24:36.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ReceiverSidebar.cshtml",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Shared\\_ReceiverSidebar.cshtml",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Views\\Shared\\_ReceiverSidebar.cshtml",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Shared\\_ReceiverSidebar.cshtml",
+              "RelativeToolTip": "BloodBankFrontend\\Views\\Shared\\_ReceiverSidebar.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T14:02:43.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReceiverController.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Controllers\\ReceiverController.cs",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Controllers\\ReceiverController.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Controllers\\ReceiverController.cs",
+              "RelativeToolTip": "BloodBankFrontend\\Controllers\\ReceiverController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAcwHMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T13:48:58.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateBloodRequestViewModel.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Models\\CreateBloodRequestViewModel.cs",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Models\\CreateBloodRequestViewModel.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Models\\CreateBloodRequestViewModel.cs",
+              "RelativeToolTip": "BloodBankFrontend\\Models\\CreateBloodRequestViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T17:43:25.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DonorController.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Controllers\\DonorController.cs",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Controllers\\DonorController.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Controllers\\DonorController.cs",
+              "RelativeToolTip": "BloodBankFrontend\\Controllers\\DonorController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T07:53:24.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FindDonors.cshtml",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Receiver\\FindDonors.cshtml",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Views\\Receiver\\FindDonors.cshtml",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Receiver\\FindDonors.cshtml",
+              "RelativeToolTip": "BloodBankFrontend\\Views\\Receiver\\FindDonors.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAEAAAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-27T13:59:02.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "BloodBankFrontend\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T13:48:16.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ManageAdmin.cshtml",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Admin\\ManageAdmin.cshtml",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Views\\Admin\\ManageAdmin.cshtml",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Admin\\ManageAdmin.cshtml",
+              "RelativeToolTip": "BloodBankFrontend\\Views\\Admin\\ManageAdmin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAACOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T14:44:52.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Admin\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Views\\Admin\\Edit.cshtml",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Admin\\Edit.cshtml",
+              "RelativeToolTip": "BloodBankFrontend\\Views\\Admin\\Edit.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwDMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T17:48:42.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateAdmin.cshtml",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Admin\\CreateAdmin.cshtml",
+              "RelativeDocumentMoniker": "BloodBankFrontend\\Views\\Admin\\CreateAdmin.cshtml",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\BloodBankBackend\\BloodBankFrontend\\Views\\Admin\\CreateAdmin.cshtml",
+              "RelativeToolTip": "BloodBankFrontend\\Views\\Admin\\CreateAdmin.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T17:17:32.856Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

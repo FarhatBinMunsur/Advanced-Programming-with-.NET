@@ -1,0 +1,6 @@
+@_3TA_HostAddress = http://localhost:5223
+
+GET {{_3TA_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FirstWebApiLab/FirstWebApiLab.csproj" />
+  <Project Path="WebApiFrontend/WebApiFrontend.csproj" Id="4e1d6787-a077-4855-94fb-252468103f2f" />
+</Solution>

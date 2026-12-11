@@ -1,0 +1,273 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1D6787-A077-4855-94FB-252468103F2F}|WebApiFrontend\\WebApiFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\firstwebapilab\\webapifrontend\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1D6787-A077-4855-94FB-252468103F2F}|WebApiFrontend\\WebApiFrontend.csproj|solutionrelative:webapifrontend\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\firstwebapilab\\firstwebapilab\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|solutionrelative:firstwebapilab\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\firstwebapilab\\firstwebapilab\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|solutionrelative:firstwebapilab\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1D6787-A077-4855-94FB-252468103F2F}|WebApiFrontend\\WebApiFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\firstwebapilab\\webapifrontend\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E1D6787-A077-4855-94FB-252468103F2F}|WebApiFrontend\\WebApiFrontend.csproj|solutionrelative:webapifrontend\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1D6787-A077-4855-94FB-252468103F2F}|WebApiFrontend\\WebApiFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\firstwebapilab\\webapifrontend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1D6787-A077-4855-94FB-252468103F2F}|WebApiFrontend\\WebApiFrontend.csproj|solutionrelative:webapifrontend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\firstwebapilab\\firstwebapilab\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|solutionrelative:firstwebapilab\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1D6787-A077-4855-94FB-252468103F2F}|WebApiFrontend\\WebApiFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\firstwebapilab\\webapifrontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1D6787-A077-4855-94FB-252468103F2F}|WebApiFrontend\\WebApiFrontend.csproj|solutionrelative:webapifrontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1D6787-A077-4855-94FB-252468103F2F}|WebApiFrontend\\WebApiFrontend.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\firstwebapilab\\webapifrontend\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1D6787-A077-4855-94FB-252468103F2F}|WebApiFrontend\\WebApiFrontend.csproj|solutionrelative:webapifrontend\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\firstwebapilab\\firstwebapilab\\ef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|solutionrelative:firstwebapilab\\ef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\firstwebapilab\\firstwebapilab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|solutionrelative:firstwebapilab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\firstwebapilab\\firstwebapilab\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|solutionrelative:firstwebapilab\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\firstwebapilab\\firstwebapilab\\guard\\sessionauthorizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|solutionrelative:firstwebapilab\\guard\\sessionauthorizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\firstwebapilab\\firstwebapilab\\firstwebapilab.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|solutionrelative:firstwebapilab\\firstwebapilab.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\firstwebapilab\\firstwebapilab\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4D09185B-A914-803C-E72B-D99EF0DDD03E}|FirstWebApiLab\\FirstWebApiLab.csproj|solutionrelative:firstwebapilab\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 587,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "FirstWebApiLab\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\Controllers\\UserController.cs",
+              "RelativeToolTip": "FirstWebApiLab\\Controllers\\UserController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAA1wBUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T07:43:45.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "FirstWebApiLab\\Controllers\\CourseController.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "FirstWebApiLab\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T08:41:35.265Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 520,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\WebApiFrontend\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApiFrontend\\Views\\User\\Index.cshtml",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\WebApiFrontend\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "WebApiFrontend\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-24T17:45:09.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\WebApiFrontend\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WebApiFrontend\\Models\\User.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\WebApiFrontend\\Models\\User.cs",
+              "RelativeToolTip": "WebApiFrontend\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:13:10.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\WebApiFrontend\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "WebApiFrontend\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\WebApiFrontend\\Controllers\\UserController.cs",
+              "RelativeToolTip": "WebApiFrontend\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwCgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:07:46.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\Models\\User.cs",
+              "RelativeDocumentMoniker": "FirstWebApiLab\\Models\\User.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\Models\\User.cs",
+              "RelativeToolTip": "FirstWebApiLab\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T07:24:35.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "FirstWebApiLab\\Models\\Course.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\Models\\Course.cs",
+              "RelativeToolTip": "FirstWebApiLab\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T07:24:58.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\WebApiFrontend\\Program.cs",
+              "RelativeDocumentMoniker": "WebApiFrontend\\Program.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\WebApiFrontend\\Program.cs",
+              "RelativeToolTip": "WebApiFrontend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:08:48.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\WebApiFrontend\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "WebApiFrontend\\Models\\Course.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\WebApiFrontend\\Models\\Course.cs",
+              "RelativeToolTip": "WebApiFrontend\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:15:21.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\Program.cs",
+              "RelativeDocumentMoniker": "FirstWebApiLab\\Program.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\Program.cs",
+              "RelativeToolTip": "FirstWebApiLab\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T07:40:35.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\EF\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FirstWebApiLab\\EF\\AppDbContext.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\EF\\AppDbContext.cs",
+              "RelativeToolTip": "FirstWebApiLab\\EF\\AppDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T07:30:15.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SessionAuthorizer.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\Guard\\SessionAuthorizer.cs",
+              "RelativeDocumentMoniker": "FirstWebApiLab\\Guard\\SessionAuthorizer.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\Guard\\SessionAuthorizer.cs",
+              "RelativeToolTip": "FirstWebApiLab\\Guard\\SessionAuthorizer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T07:55:56.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FirstWebApiLab.csproj",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\FirstWebApiLab.csproj",
+              "RelativeDocumentMoniker": "FirstWebApiLab\\FirstWebApiLab.csproj",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\FirstWebApiLab.csproj",
+              "RelativeToolTip": "FirstWebApiLab\\FirstWebApiLab.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-24T07:24:07.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\appsettings.json",
+              "RelativeDocumentMoniker": "FirstWebApiLab\\appsettings.json",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\FirstWebApiLab\\FirstWebApiLab\\appsettings.json",
+              "RelativeToolTip": "FirstWebApiLab\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-24T07:23:24.422Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
