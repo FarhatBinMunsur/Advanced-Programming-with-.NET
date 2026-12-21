@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E22003AA-D518-C995-61BC-B47694F22E2D}|3TaPractice.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\3tapractice\\3ta.dal\\ef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E22003AA-D518-C995-61BC-B47694F22E2D}|3TaPractice.csproj|solutionrelative:3ta.dal\\ef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E22003AA-D518-C995-61BC-B47694F22E2D}|3TaPractice.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\3tapractice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E22003AA-D518-C995-61BC-B47694F22E2D}|3TaPractice.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E45304-323C-FD33-C75E-C2FBA0BD467A}|3Ta.DAL\\3Ta.DAL.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\3tapractice\\3ta.dal\\dependecyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6E45304-323C-FD33-C75E-C2FBA0BD467A}|3Ta.DAL\\3Ta.DAL.csproj|solutionrelative:3ta.dal\\dependecyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E45304-323C-FD33-C75E-C2FBA0BD467A}|3Ta.DAL\\3Ta.DAL.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\3tapractice\\3ta.dal\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6E45304-323C-FD33-C75E-C2FBA0BD467A}|3Ta.DAL\\3Ta.DAL.csproj|solutionrelative:3ta.dal\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E45304-323C-FD33-C75E-C2FBA0BD467A}|3Ta.DAL\\3Ta.DAL.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\3tapractice\\3ta.dal\\3ta.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B6E45304-323C-FD33-C75E-C2FBA0BD467A}|3Ta.DAL\\3Ta.DAL.csproj|solutionrelative:3ta.dal\\3ta.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E45304-323C-FD33-C75E-C2FBA0BD467A}|3Ta.DAL\\3Ta.DAL.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\3tapractice\\3ta.dal\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6E45304-323C-FD33-C75E-C2FBA0BD467A}|3Ta.DAL\\3Ta.DAL.csproj|solutionrelative:3ta.dal\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E45304-323C-FD33-C75E-C2FBA0BD467A}|3Ta.DAL\\3Ta.DAL.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\3tapractice\\3ta.dal\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6E45304-323C-FD33-C75E-C2FBA0BD467A}|3Ta.DAL\\3Ta.DAL.csproj|solutionrelative:3ta.dal\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 611,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\3Ta.DAL\\Models\\User.cs",
+              "RelativeDocumentMoniker": "3Ta.DAL\\Models\\User.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\3Ta.DAL\\Models\\User.cs",
+              "RelativeToolTip": "3Ta.DAL\\Models\\User.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:39:20.099Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T07:46:44.829Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DependecyInjection.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\3Ta.DAL\\DependecyInjection.cs",
+              "RelativeDocumentMoniker": "3Ta.DAL\\DependecyInjection.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\3Ta.DAL\\DependecyInjection.cs",
+              "RelativeToolTip": "3Ta.DAL\\DependecyInjection.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:44:20.277Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\3Ta.DAL\\EF\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "3Ta.DAL\\EF\\AppDbContext.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\3Ta.DAL\\EF\\AppDbContext.cs",
+              "RelativeToolTip": "3Ta.DAL\\EF\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:42:07.962Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\3Ta.DAL\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "3Ta.DAL\\Repositories\\UserRepository.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\3Ta.DAL\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "3Ta.DAL\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:41:19.843Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\3Ta.DAL\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "3Ta.DAL\\Repositories\\IUserRepository.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\3Ta.DAL\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "3Ta.DAL\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:40:17.7Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "3Ta.DAL",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\3Ta.DAL\\3Ta.DAL.csproj",
+              "RelativeDocumentMoniker": "3Ta.DAL\\3Ta.DAL.csproj",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\3TaPractice\\3Ta.DAL\\3Ta.DAL.csproj",
+              "RelativeToolTip": "3Ta.DAL\\3Ta.DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-15T07:30:05.643Z",
+              "EditorCaption": "",
+              "OwnerCaption": "3Ta.DAL"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="3Ta.BLL/3Ta.BLL.csproj" />
+  <Project Path="3Ta.DAL/3Ta.DAL.csproj" />
+  <Project Path="3TaPractice.csproj" />
+</Solution>

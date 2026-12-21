@@ -1,0 +1,16 @@
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\bin\Debug\net10.0\3Ta.BLL.deps.json
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\bin\Debug\net10.0\3Ta.BLL.dll
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\bin\Debug\net10.0\3Ta.BLL.pdb
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\bin\Debug\net10.0\3Ta.DAL.dll
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\bin\Debug\net10.0\3Ta.DAL.pdb
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\obj\Debug\net10.0\3Ta.BLL.csproj.AssemblyReference.cache
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\obj\Debug\net10.0\3Ta.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\obj\Debug\net10.0\3Ta.BLL.AssemblyInfoInputs.cache
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\obj\Debug\net10.0\3Ta.BLL.AssemblyInfo.cs
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\obj\Debug\net10.0\3Ta.BLL.csproj.CoreCompileInputs.cache
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\obj\Debug\net10.0\3Ta.BLL.sourcelink.json
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\obj\Debug\net10.0\3Ta.BLL.csproj.Up2Date
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\obj\Debug\net10.0\3Ta.BLL.dll
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\obj\Debug\net10.0\refint\3Ta.BLL.dll
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\obj\Debug\net10.0\3Ta.BLL.pdb
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.BLL\obj\Debug\net10.0\ref\3Ta.BLL.dll

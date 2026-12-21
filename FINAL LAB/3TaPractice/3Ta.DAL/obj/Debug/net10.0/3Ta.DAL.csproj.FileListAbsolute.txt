@@ -1,0 +1,14 @@
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.DAL\bin\Debug\net10.0\3Ta.DAL.deps.json
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.DAL\bin\Debug\net10.0\3Ta.DAL.dll
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.DAL\bin\Debug\net10.0\3Ta.DAL.pdb
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.DAL\obj\Debug\net10.0\3Ta.DAL.csproj.AssemblyReference.cache
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.DAL\obj\Debug\net10.0\3Ta.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.DAL\obj\Debug\net10.0\3Ta.DAL.AssemblyInfoInputs.cache
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.DAL\obj\Debug\net10.0\3Ta.DAL.AssemblyInfo.cs
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.DAL\obj\Debug\net10.0\3Ta.DAL.csproj.CoreCompileInputs.cache
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.DAL\obj\Debug\net10.0\3Ta.DAL.sourcelink.json
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.DAL\obj\Debug\net10.0\3Ta.DAL.dll
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.DAL\obj\Debug\net10.0\refint\3Ta.DAL.dll
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.DAL\obj\Debug\net10.0\3Ta.DAL.pdb
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.DAL\obj\Debug\net10.0\ref\3Ta.DAL.dll
+D:\AIUB\AIUB 9th(Fall 26-27) Semester\Advance Prog. with .NET\LAB\FINAL LAB\3TaPractice\3Ta.DAL\obj\Debug\net10.0\3Ta.DAL.csproj.Up2Date

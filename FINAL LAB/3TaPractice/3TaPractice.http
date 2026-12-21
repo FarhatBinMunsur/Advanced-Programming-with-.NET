@@ -1,0 +1,6 @@
+@_3TaPractice_HostAddress = http://localhost:5157
+
+GET {{_3TaPractice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

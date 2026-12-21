@@ -16,7 +16,17 @@ namespace IntroToMVC.Controllers
 
         public IActionResult Create()
         {
+            Response.Cookies.Append("Name", "Mahir", new CookieOptions { Expires = DateTime.Now.AddSeconds(40), HttpOnly=true});
+            Response.Cookies.Append("email", "Mahir@gmail.com");
+
             return View();
+        }
+
+        public IActionResult DeleteCookie()
+        {
+            Response.Cookies.Delete("Name");
+            Response.Cookies.Append("Pass", "112233", new CookieOptions { Expires = DateTime.Now.AddSeconds(10), HttpOnly = true });
+            return RedirectToAction("Create");
         }
 
         public IActionResult Details(int id)

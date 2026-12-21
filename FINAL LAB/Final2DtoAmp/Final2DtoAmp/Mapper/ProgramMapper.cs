@@ -10,9 +10,21 @@ namespace Final2DtoAmp.Mapper
         {
 
            
-            CreateMap<Student,StudentDto>();
+            //CreateMap<Student,StudentDto>();
 
             CreateMap<StudentProfile, ProfileDto>();
+
+            //CreateMap<StudentDto, Student>();
+
+            CreateMap<ProfileDto,StudentProfile>();
+
+            CreateMap<StudentUpdateDto, Student>();
+
+            //Reverse Mapping - duita alada mapping likhar dorkar nai
+            CreateMap<Student,StudentDto>().ReverseMap();
+
+            //CreateMap<Student, StudentDto>().
+            //    ForMember(d => d.Name, op => op.MapFrom(s => s.Name.ToUpper())).ReverseMap();
 
 
 

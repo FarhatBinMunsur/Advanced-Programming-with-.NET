@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\Final2DtoAmp\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\final2dtoamp\\final2dtoamp\\mapper\\programmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|solutionrelative:final2dtoamp\\mapper\\programmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\final2dtoamp\\final2dtoamp\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|solutionrelative:final2dtoamp\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,16 +15,16 @@
       "RelativeMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|solutionrelative:final2dtoamp\\dto\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\final2dtoamp\\final2dtoamp\\mapper\\programmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|solutionrelative:final2dtoamp\\mapper\\programmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\final2dtoamp\\final2dtoamp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|solutionrelative:final2dtoamp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\final2dtoamp\\final2dtoamp\\dto\\studentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|solutionrelative:final2dtoamp\\dto\\studentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\final2dtoamp\\final2dtoamp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|solutionrelative:final2dtoamp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\final2dtoamp\\final2dtoamp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|solutionrelative:final2dtoamp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4E3BB484-468B-17FE-A81F-A3C23F848179}|Final2DtoAmp\\Final2DtoAmp.csproj|d:\\aiub\\aiub 9th(fall 26-27) semester\\advance prog. with .net\\lab\\final lab\\final2dtoamp\\final2dtoamp\\ef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -42,7 +46,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 611,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -58,7 +62,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
+              "Title": "StudentUpdateDto.cs",
+              "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\Final2DtoAmp\\Final2DtoAmp\\Dto\\StudentUpdateDto.cs",
+              "RelativeDocumentMoniker": "Final2DtoAmp\\Dto\\StudentUpdateDto.cs",
+              "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\Final2DtoAmp\\Final2DtoAmp\\Dto\\StudentUpdateDto.cs",
+              "RelativeToolTip": "Final2DtoAmp\\Dto\\StudentUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T14:03:24.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "StudentDto.cs",
               "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\Final2DtoAmp\\Final2DtoAmp\\Dto\\StudentDto.cs",
               "RelativeDocumentMoniker": "Final2DtoAmp\\Dto\\StudentDto.cs",
@@ -71,33 +88,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "StudentController.cs",
               "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\Final2DtoAmp\\Final2DtoAmp\\Controllers\\StudentController.cs",
               "RelativeDocumentMoniker": "Final2DtoAmp\\Controllers\\StudentController.cs",
               "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\Final2DtoAmp\\Final2DtoAmp\\Controllers\\StudentController.cs",
               "RelativeToolTip": "Final2DtoAmp\\Controllers\\StudentController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBMAAAA6AAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA7wGUAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T08:18:07.208Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "ProgramMapper.cs",
               "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\Final2DtoAmp\\Final2DtoAmp\\Mapper\\ProgramMapper.cs",
               "RelativeDocumentMoniker": "Final2DtoAmp\\Mapper\\ProgramMapper.cs",
               "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\Final2DtoAmp\\Final2DtoAmp\\Mapper\\ProgramMapper.cs",
               "RelativeToolTip": "Final2DtoAmp\\Mapper\\ProgramMapper.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T08:01:28.606Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\Final2DtoAmp\\Final2DtoAmp\\Program.cs",
               "RelativeDocumentMoniker": "Final2DtoAmp\\Program.cs",
@@ -115,13 +132,14 @@
               "RelativeDocumentMoniker": "Final2DtoAmp\\appsettings.json",
               "ToolTip": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\Final2DtoAmp\\Final2DtoAmp\\appsettings.json",
               "RelativeToolTip": "Final2DtoAmp\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-01T07:56:21.965Z"
+              "WhenOpened": "2026-12-01T07:56:21.965Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\Final2DtoAmp\\Final2DtoAmp\\EF\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Final2DtoAmp\\EF\\AppDbContext.cs",
@@ -133,7 +151,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "StudentProfile.cs",
               "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\Final2DtoAmp\\Final2DtoAmp\\Model\\StudentProfile.cs",
               "RelativeDocumentMoniker": "Final2DtoAmp\\Model\\StudentProfile.cs",
@@ -145,7 +163,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "Student.cs",
               "DocumentMoniker": "D:\\AIUB\\AIUB 9th(Fall 26-27) Semester\\Advance Prog. with .NET\\LAB\\FINAL LAB\\Final2DtoAmp\\Final2DtoAmp\\Model\\Student.cs",
               "RelativeDocumentMoniker": "Final2DtoAmp\\Model\\Student.cs",

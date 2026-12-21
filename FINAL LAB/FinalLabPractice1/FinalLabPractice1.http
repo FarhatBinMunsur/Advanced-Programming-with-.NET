@@ -1,0 +1,6 @@
+@FinalLabPractice1_HostAddress = http://localhost:5130
+
+GET {{FinalLabPractice1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
